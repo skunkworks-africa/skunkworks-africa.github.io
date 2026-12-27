@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://skunkworks-africa.github.io/sitemap.xml
